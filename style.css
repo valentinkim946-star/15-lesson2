@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 620px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.container div{
+    width: 200px;
+    height: 200px;
+    background-color:#9C92D9;
+}
+
+.circli{
+    order:5;
+    background-image: url('./img/Property\ 1=•\ for\ Center.png');
+    background-size: cover;
+}
+ 
+.top-left{
+    order: 1;
+}
+
+.top-center{
+    order: 1;
+}
+
+.top-right{
+    order: 1;
+}
+
+.left-center{
+    order: 4;
+}
+
+.right-center{
+    order: 6;
+}
+
+.bottom-left{
+    order: 7;
+}
+
+.bottom-center{
+    order: 8;
+}
+
+.bottom-right{
+    order: 9;
+}
+
+.top-left:hover ~ .circli{
+    
+    background-image: url('./img/Property\ 1=•\ for\ Top\ Left.png');
+}
+
+.top-center:hover ~ .circli{
+    background-image: url('./img/Property\ 1=•\ for\ Top.png');
+}
+
+.top-right:hover ~ .circli{
+    background-image: url('./img/Property\ 1=•\ for\ Top\ Right.png');
+}
+
+.left-center:hover ~ .circli{
+    background-image: url('./img/Property\ 1=•\ for\ Left.png');
+}
+
+.right-center:hover ~ .circli{
+   background-image: url('./img/Property\ 1=•\ for\ Right.png');
+}
+
+.bottom-left:hover ~ .circli{
+   background-image: url('./img/Property\ 1=•\ for\ Bottom\ Left.png');
+}
+
+.bottom-center:hover ~ .circli{
+    background-image: url('./img/Property\ 1=•\ for\ Bottom.png');
+}
+
+.bottom-right:hover ~ .circli{
+    background-image: url('./img/Property\ 1=•\ for\ Bottom\ Right.png');
+}
